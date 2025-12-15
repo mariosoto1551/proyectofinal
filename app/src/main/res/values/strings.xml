@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">Fitness Club</string>
+
+    <!-- Estados -->
+    <string name="activo">Activo</string>
+    <string name="inactivo">Inactivo</string>
+
+    <!-- Botones -->
+    <string name="agregar">Agregar</string>
+    <string name="buscar">Buscar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="ver_todos">Ver Todos</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <!-- Mensajes -->
+    <string name="complete_campos">Complete todos los campos</string>
+    <string name="error_cargar">Error al cargar datos</string>
+    <string name="error_insertar">Error al insertar registro</string>
+    <string name="error_actualizar">Error al actualizar registro</string>
+    <string name="error_eliminar">Error al eliminar registro</string>
+    <string name="exito">Operación exitosa</string>
+
+    <!-- Placeholders -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_ci">CI</string>
+    <string name="hint_celular">Celular</string>
+    <string name="hint_fecha">Fecha</string>
+    <string name="hint_mes">Mes</string>
+    <string name="hint_monto">Monto</string>
+    <string name="hint_especialidades">Especialidades</string>
+    <string name="hint_horas">Horas</string>
+    <string name="hint_precio">Precio</string>
+
+    <!-- Mensajes de Pago -->
+    <string name="pago_registro_exitoso">Pago registrado exitosamente</string>
+    <string name="pago_actualizado_exito">Pago actualizado exitosamente</string>
+    <string name="pago_eliminado_exito">Pago eliminado exitosamente</string>
+    <string name="error_seleccionar_inscripcion">Seleccione una inscripción</string>
+    <string name="error_mes_vacio">Ingrese el mes (formato MM/AAAA)</string>
+    <string name="error_monto_vacio">Ingrese el monto</string>
+    <string name="error_monto_invalido">Ingrese un monto válido mayor a 0</string>
+    <string name="error_formato_mes">Formato de mes inválido. Use MM/AAAA (ej: 12/2024)</string>
+    <string name="error_mes_logico">El mes debe estar entre 01 y 12</string>
+    <string name="hint_mes_formato">MM/AAAA (ej: 12/2024)</string>
+    <string name="no_inscripciones">No hay inscripciones disponibles</string>
+    <string name="inscripciones_disponibles">Inscripciones disponibles: %d</string>
+    <string name="pagos_registrados">Pagos registrados: %d</string>
+    <string name="total_pagado">Total pagado: Bs. %.2f</string>
+
+    <!-- ============ STRINGS PARA REPORTES ============ -->
+    <string name="titulo_reportes">REPORTES</string>
+    <string name="reporte_socios">Reporte de Socios</string>
+    <string name="reporte_clases">Reporte de Clases</string>
+    <string name="reporte_inscripciones">Reporte de Entrenadores</string>
+    <string name="reporte_pagos">Reporte de Pagos</string>
+
+    <!-- Estadísticas -->
+    <string name="total_socios">Total Socios: %d</string>
+    <string name="socios_activos">Socios Activos: %d</string>
+    <string name="socios_inactivos">Socios Inactivos: %d</string>
+    <string name="total_clases">Total Clases: %d</string>
+    <string name="total_entrenadores">Total Entrenadores: %d</string>
+    <string name="total_inscripciones">Total Inscripciones: %d</string>
+    <string name="total_pagos">Total Pagos: %d</string>
+    <string name="ingreso_total">Ingreso Total: Bs. %.2f</string>
+    <string name="promedio_pago">Pago Promedio: Bs. %.2f</string>
+
+    <!-- Filtros -->
+    <string name="filtrar_socios_activos">Solo Activos</string>
+    <string name="filtrar_todos_socios">Todos los Socios</string>
+    <string name="filtrar_por_mes">Filtrar por Mes</string>
+    <string name="filtrar_por_socio">Filtrar por Socio</string>
+    <string name="filtrar_por_clase">Filtrar por Clase</string>
+
+    <!-- Columnas de tablas -->
+    <string name="columna_codigo">Código</string>
+    <string name="columna_nombre">Nombre</string>
+    <string name="columna_ci">CI</string>
+    <string name="columna_celular">Celular</string>
+    <string name="columna_estado">Estado</string>
+    <string name="columna_clase">Clase</string>
+    <string name="columna_horas">Horas</string>
+    <string name="columna_precio">Precio</string>
+    <string name="columna_entrenador">Entrenador</string>
+    <string name="columna_especialidades">Especialidades</string>
+    <string name="columna_fecha_inscripcion">Fecha Inscripción</string>
+    <string name="columna_mes">Mes</string>
+    <string name="columna_monto">Monto</string>
+    <string name="columna_inscripcion">Inscripción</string>
+    <string name="columna_acciones">Acciones</string>
+
+    <!-- Mensajes de reportes -->
+    <string name="reporte_generando">Generando reporte...</string>
+    <string name="reporte_generado">Reporte generado</string>
+    <string name="reporte_error">Error al generar reporte</string>
+    <string name="no_hay_socios">No hay socios registrados</string>
+    <string name="no_hay_clases">No hay clases registradas</string>
+    <string name="no_hay_inscripciones_reportes">No hay inscripciones registradas</string>
+    <string name="no_hay_pagos_reportes">No hay pagos registrados</string>
+    <string name="socio_sin_inscripciones">%s no tiene inscripciones</string>
+    <string name="clase_sin_inscripciones">%s no tiene inscripciones</string>
+
+    <!-- Totales y resúmenes -->
+    <string name="resumen_socio">Socio: %s</string>
+    <string name="total_inscripciones_socio">Inscripciones: %d</string>
+    <string name="total_pagado_socio">Total Pagado: Bs. %.2f</string>
+    <string name="resumen_clase">Clase: %s</string>
+    <string name="total_inscritos">Inscritos: %d</string>
+    <string name="ingreso_clase">Ingreso Clase: Bs. %.2f</string>
+    <string name="resumen_mes">Mes: %s</string>
+    <string name="total_pagos_mes">Pagos: %d</string>
+    <string name="ingreso_mes">Ingreso Mes: Bs. %.2f</string>
+    <!-- Busca tu strings.xml y AÑADE estos 3 strings: -->
+
+    <!-- Dentro de la sección "Placeholders" o donde quieras, añade: -->
+    <string name="hint_buscar_socio">Buscar socio por nombre</string>
+    <string name="hint_filtrar_mes">Filtrar por mes (MM/AAAA)</string>
+    <string name="hint_buscar_clase">Buscar clase por nombre</string>
+
+
+
+
+
+
+
+</resources>

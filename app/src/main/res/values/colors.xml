@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores primarios (Fitness Club) -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+
+    <!-- Colores secundarios -->
+    <color name="secondary">#FF9800</color>
+    <color name="secondary_dark">#F57C00</color>
+    <color name="secondary_light">#FFE0B2</color>
+
+    <!-- Colores de éxito/error -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#F44336</color>
+    <color name="info">#00BCD4</color>
+
+    <!-- Colores de fondo -->
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Colores de texto -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Colores de borde -->
+    <color name="border_light">#E0E0E0</color>
+    <color name="border_medium">#BDBDBD</color>
+
+    <!-- Colores de estado -->
+    <color name="state_active">#4CAF50</color>
+    <color name="state_inactive">#F44336</color>
+    <color name="state_pending">#FF9800</color>
+
+    <!-- Degradados y efectos -->
+    <color name="gradient_start">#2196F3</color>
+    <color name="gradient_end">#1976D2</color>
+    <color name="shadow">#1A000000</color>
+    <color name="overlay">#66000000</color>
+
+    <!-- Colores específicos para secciones -->
+    <color name="socios_section">#4CAF50</color>
+    <color name="clases_section">#2196F3</color>
+    <color name="entrenadores_section">#9C27B0</color>
+    <color name="inscripciones_section">#FF9800</color>
+    <color name="pagos_section">#F44336</color>
+    <color name="reportes_section">#00BCD4</color>
+</resources>
